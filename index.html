@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pix de Presente</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Times New Roman", Georgia, serif;
+    }
+
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #f3d6d8;
+        height: 100vh;
+    }
+
+    .container {
+        width: 1080px;
+        height: 1920px;
+        background-image: url("pix_presente_15anos.jpg");
+        background-size: cover;
+        background-position: center;
+        position: relative;
+    }
+
+    .content {
+        position: absolute;
+        bottom: 160px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .label {
+        font-size: 28px;
+        color: #000;
+        margin-bottom: 16px;
+    }
+
+    button {
+        background-color: #F2888F;
+        border: none;
+        padding: 18px 50px;
+        border-radius: 40px;
+        font-size: 22px;
+        cursor: pointer;
+        color: #000;
+    }
+
+    .message {
+        margin-top: 16px;
+        font-size: 22px;
+        color: #000;
+        display: none;
+    }
+
+    @media (max-width: 1080px) {
+        .container {
+            width: 100%;
+            height: 100vh;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="content">
+        <div class="label">copiar chave Pix</div>
+
+        <button onclick="copiarPix()">
+            51997110821
+        </button>
+
+        <div id="mensagem" class="message">
+            Pix copiado
+        </div>
+    </div>
+</div>
+
+<script>
+    function copiarPix() {
+        navigator.clipboard.writeText("51997110821");
+        document.getElementById("mensagem").style.display = "block";
+    }
+</script>
+
+</body>
+</html>
